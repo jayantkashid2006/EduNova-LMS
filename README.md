@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EduNova
 
 EduNova is a responsive learning platform demo built with React, React Router, regular CSS, React Icons, Context API, and browser LocalStorage.
@@ -28,3 +29,7 @@ Any valid email and password of at least six characters can log in. Registration
 - Authentication, contact submission, newsletter signup, course video playback, and course data are demo-only and do not connect to a backend. Classroom lesson panels are illustrative; the player area is a designed placeholder, so no third-party video is loaded.
 - Completed courses are demonstrated by marking all lessons complete in the classroom. The browser print dialog can save a certificate as PDF.
 - Learner data is stored only in the current browser profile and can be cleared through browser storage settings.
+=======
+# EduNova-LMS
+Learning Management Website using React
+>>>>>>> b150fbc9dd4dc91b6b0f2efccad589ff36afde0c
